@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import  { useState } from 'react';
 import { Navigation } from './components/layout/Navigation';
 import { HomeScreen } from './components/screens/HomeScreen';
 import { PaymentScreen } from './components/screens/PaymentScreen';
